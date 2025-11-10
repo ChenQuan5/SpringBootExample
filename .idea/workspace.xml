@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="82867ead-ddda-4596-9dc7-60cde720f361" name="更改" comment="整合Mybatis-基础框架" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$/spring-boot-basis">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/spring-boot-basic" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\ProprammingSoftware\Build tools\Maven repositories" />
+        <option name="mavenHome" value="$PROJECT_DIR$/../../../../Build tools/Maven/apache-maven-3.6.3" />
+        <option name="showDialogWithAdvancedSettings" value="true" />
+        <option name="userSettingsFile" value="D:\ProprammingSoftware\Build tools\Maven\apache-maven-3.6.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="35GmpQ5lzn90ljVgq3u6DUwkyjh" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="sortKey" value="BY_TIME_ASCENDING" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ApiPost:METDOD_SEND_RECORD:spring-boot-basic": "{\"/blog/version-1.0/user/findById\":[{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"timestamp\\\":\\\"2025-11-10 13:42:14\\\",\\\"status\\\":500,\\\"error\\\":\\\"Internal Server Error\\\",\\\"path\\\":\\\"/api/blog/version-1.0/user/findById\\\"}\",\"responseHeader\":{\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"close\"],\"Date\":[\"Mon, 10 Nov 2025 05:42:14 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":11.0,\"day\":10.0},\"time\":{\"hour\":13.0,\"minute\":42.0,\"second\":14.0,\"nano\":7.727017E8}}},{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"timestamp\\\":\\\"2025-11-10 13:42:59\\\",\\\"status\\\":500,\\\"error\\\":\\\"Internal Server Error\\\",\\\"path\\\":\\\"/api/blog/version-1.0/user/findById\\\"}\",\"responseHeader\":{\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"close\"],\"Date\":[\"Mon, 10 Nov 2025 05:42:59 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":11.0,\"day\":10.0},\"time\":{\"hour\":13.0,\"minute\":42.0,\"second\":59.0,\"nano\":7.71879E7}}},{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"timestamp\\\":\\\"2025-11-10 13:43:41\\\",\\\"status\\\":500,\\\"error\\\":\\\"Internal Server Error\\\",\\\"path\\\":\\\"/api/blog/version-1.0/user/findById\\\"}\",\"responseHeader\":{\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"close\"],\"Date\":[\"Mon, 10 Nov 2025 05:43:41 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":11.0,\"day\":10.0},\"time\":{\"hour\":13.0,\"minute\":43.0,\"second\":41.0,\"nano\":9.21528E7}}},{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"timestamp\\\":\\\"2025-11-10 13:45:44\\\",\\\"status\\\":500,\\\"error\\\":\\\"Internal Server Error\\\",\\\"path\\\":\\\"/api/blog/version-1.0/user/findById\\\"}\",\"responseHeader\":{\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"close\"],\"Date\":[\"Mon, 10 Nov 2025 05:45:44 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":11.0,\"day\":10.0},\"time\":{\"hour\":13.0,\"minute\":45.0,\"second\":44.0,\"nano\":6.920368E8}}},{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"timestamp\\\":\\\"2025-11-10 13:47:19\\\",\\\"status\\\":500,\\\"error\\\":\\\"Internal Server Error\\\",\\\"path\\\":\\\"/api/blog/version-1.0/user/findById\\\"}\",\"responseHeader\":{\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"close\"],\"Date\":[\"Mon, 10 Nov 2025 05:47:19 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":11.0,\"day\":10.0},\"time\":{\"hour\":13.0,\"minute\":47.0,\"second\":19.0,\"nano\":8.934872E8}}},{\"url\":\"http://localhost:8080/api/blog/version-1.0/user/findById\",\"header\":[],\"query\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户Id\",\"is_checked\":1,\"not_null\":\"1\",\"field_type\":\"String\"}],\"rest\":[],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"{\\\"message\\\":\\\"SUCCESS\\\",\\\"status\\\":200,\\\"data\\\":{\\\"userId\\\":\\\"1\\\",\\\"avatar\\\":\\\"https://example.com/avatar.png\\\",\\\"username\\\":\\\"寮犱笁\\\",\\\"password\\\":\\\"33333333\\\",\\\"synopsis\\\":\\\"杩欐槸寮犱笁鐨勭畝浠�\\\",\\\"phoneNumber\\\":\\\"13812345678\\\",\\\"birthday\\\":\\\"1990-01-01\\\",\\\"gender\\\":\\\"10\\\",\\\"mailBox\\\":\\\"zha1234@example.com\\\",\\\"epitaph\\\":\\\"鐢熷懡鍦ㄤ簬杩愬姩锛岄潤姝㈡槸姝讳骸!!!!\\\",\\\"type\\\":\\\"20\\\",\\\"createTime\\\":\\\"2023-07-21T15:23:59\\\",\\\"updateTime\\\":\\\"2023-07-21T15:23:59\\\"}}\",\"responseHeader\":{\"Keep-Alive\":[\"timeout\\u003d60\"],\"Transfer-Encoding\":[\"chunked\"],\"Connection\":[\"keep-alive\"],\"Date\":[\"Mon, 10 Nov 2025 05:48:22 GMT\"],\"Content-Type\":[\"application/json\"]},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025,\"month\":11,\"day\":10},\"time\":{\"hour\":13,\"minute\":48,\"second\":22,\"nano\":436786900}}}]}",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "android.gradle.sync.needed": "true",
+    "git-widget-placeholder": "master",
+    "jdk.selected.JAVA_MODULE": "17",
+    "last_opened_file_path": "D:/ProprammingSoftware/Code/Java/unknown/SpringBootExample",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "spring.configuration.checksum": "414918ed245304d2f83d30abf2c4e8c6",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\ProprammingSoftware\Code\Java\unknown\SpringBoot-Example\spring-boot-basic\src\main\java\com\example\basic\service" />
+      <recent name="D:\ProprammingSoftware\Code\Java\unknown\SpringBoot-Example\spring-boot-basic\src\main\java\com\example\basic" />
+      <recent name="D:\ProprammingSoftware\Code\Java\unknown\SpringBoot-Example\spring-boot-basic\src\main\java\com\example\basic\common" />
+      <recent name="D:\ProprammingSoftware\Code\Java\unknown\SpringBoot-Example\spring-boot-basic\src\main\resources\mapper" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.basic.controller" />
+      <recent name="com.example.basic.mapper" />
+      <recent name="com.example.basic.entity" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="SpringBootBasicApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="spring-boot-basic" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.basic.SpringBootBasicApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.basic.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.SpringBootBasicApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="82867ead-ddda-4596-9dc7-60cde720f361" name="更改" comment="" />
+      <created>1762744966888</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762744966888</updated>
+      <workItem from="1762744970923" duration="641000" />
+      <workItem from="1762745838557" duration="8943000" />
+      <workItem from="1762775026615" duration="64000" />
+    </task>
+    <task id="LOCAL-00001" summary="整合Mybatis-基础框架">
+      <option name="closed" value="true" />
+      <created>1762774141097</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762774141097</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="整合Mybatis-基础框架" />
+    <option name="LAST_COMMIT_MESSAGE" value="整合Mybatis-基础框架" />
+  </component>
+</project>
